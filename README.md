@@ -1,4 +1,4 @@
-# ShoWork
+# ShoWork DA Agent
 
 ShoWork is a DA agent with no AI: it checks the data, runs the SQL and writes the report, so readers don't need Excel, PostgreSQL or Power BI.
 
